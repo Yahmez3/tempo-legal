@@ -4,7 +4,7 @@ title: Tempo — Privacy Policy
 
 # Privacy Policy
 
-**Last updated: 26 November 2026**
+**Last updated: 1 December 2026**
 
 Tempo is made by James O'Brien ("we", "us"), based in Australia. This policy explains what the Tempo app for iPhone, iPad and Mac uses, where that data goes, and what we don't do with it. If anything is unclear, email us at the address at the bottom.
 
@@ -46,7 +46,8 @@ Apart from your calendars and Reminders, Tempo stores these in its own storage o
 - the leave-by record described above
 - voice memos
 - the random ID for the request counter, and any crash reports waiting to be sent
-- a phrase you gave Siri to add an event, until Tempo opens
+- a phrase you gave Siri to add an event, until Tempo opens and passes it to Quick Add
+- on iPhone and iPad from version 1.1: the sentence in Quick Add's field that you haven't added yet, whether you typed it or it arrived from Siri or a shared link. It's still there the next time you open Quick Add. Tempo forgets it when you add it, pass it on to the event editor or Ask Tempo, tap Cancel, or clear the field
 - your choices for "Share crash reports" and "Sharing with Anthropic", and small counters that decide when to ask you for an App Store rating
 
 Tempo also adds the titles, times, places and calendar names of events from the calendars it shows to iOS search (Spotlight) on your device, so you can find them from the Home Screen. Everything in the list above, except crash reports waiting to be sent, is included in your iPhone or iPad backup if you back up to iCloud or a computer.
@@ -113,7 +114,7 @@ Quick Add first reads your sentence on your device. It only asks Claude when all
 - what you've typed so far, each time you pause for about half a second while Tempo is still unsure, cut to 500 characters at most
 - today's date and time, your time zone, and your language and region setting
 
-No tasks, events, notes or earlier messages are sent. Claude sends back a suggestion, such as a title, date and duration. Nothing is saved until you tap to add it. An event opens in the editor first, so you can change anything. A task is saved from the preview card, which shows its title, due date, time estimate and priority. Any note Claude suggests is saved with the task too, and you can edit or delete it afterwards. Claude can't change anything in Tempo from Quick Add.
+No tasks, events, notes or earlier messages are sent. Claude sends back a suggestion, such as a title, date and duration. Nothing is saved until you send the sentence or tap to add it. In version 1.0, and on a Mac, an event then opens in the editor first, so you can change anything. On iPhone and iPad from version 1.1, an event that is complete (it has a title, a day, and a time or "all day") is added to your calendar straight away, and Tempo shows what it added, with Undo and Edit. Anything Tempo still needs to ask you about opens in the editor first, as before. If you send while Claude is still reading your sentence, Tempo waits up to two seconds for the suggestion, then adds the event and shows what it added. A task is saved from the preview card, which shows its title, due date, time estimate and priority. Any note Claude suggests is saved with the task too, and you can edit or delete it afterwards. Claude can't change anything in Tempo from Quick Add: Tempo saves only when you send or tap.
 
 ### What Anthropic does with it
 
